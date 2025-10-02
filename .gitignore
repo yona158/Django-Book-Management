@@ -1,0 +1,30 @@
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Django database
+db.sqlite3
+
+# Media and static files
+media/
+staticfiles/
+
+# Virtual environments
+venv/
+ENV/
+env/
+*.env
+
+# Django migrations 
+books/migrations/
+other_app/migrations/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db

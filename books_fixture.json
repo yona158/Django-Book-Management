@@ -1,0 +1,67 @@
+[
+
+  {
+    "model": "books.author",
+    "pk": 1,
+    "fields": {
+      "name": "John Doe",
+      "bio": "Python developer"
+    }
+  },
+  {
+    "model": "books.author",
+    "pk": 2,
+    "fields": {
+      "name": "Jane Smith",
+      "bio": "Django expert"
+    }
+  },
+   {
+    "model": "books.category",
+    "pk": 1,
+    "fields": {
+      "name": "Programming"
+    }
+  },
+  {
+    "model": "books.category",
+    "pk": 2,
+    "fields": {
+      "name": "Web Development"
+    }
+  },
+  {
+    "model": "books.category",
+    "pk": 3,
+    "fields": {
+      "name": "Databases"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 1,
+    "fields": {
+      "title": "Django for Beginners",
+      "description": "Learn Django from scratch.",
+      "author": 1,
+      "publish_date": "2023-05-10",
+      "available": true,
+      "categories": [1, 2],
+      "image": "book/book1.png"
+    }
+  },
+
+  {
+    "model": "books.book",
+    "pk": 3,
+    "fields": {
+      "title": "Database Essentials",
+      "description": "Learn databases with examples.",
+      "author": 1,
+      "publish_date": "2023-08-20",
+      "available": false,
+      "categories": [3],
+      "image": "book/book3.png"
+    }
+  }
+]
